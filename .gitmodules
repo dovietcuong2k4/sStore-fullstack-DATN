@@ -1,6 +1,6 @@
 [submodule "eStore-backend"]
-    path = eStore-backend
-    url = https://github.com/dovietcuong2k4/e-store
+	path = eStore-backend
+	url = https://github.com/dovietcuong2k4/e-store
 [submodule "eStore-frontend"]
-    path = eStore-frontend
-    url = https://github.com/dovietcuong2k4/Estore-fe
+	path = eStore-frontend
+	url = https://github.com/dovietcuong2k4/Estore-fe
